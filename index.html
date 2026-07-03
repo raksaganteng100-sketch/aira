@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>aira</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+}
+
+.card{
+width:340px;
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+text-align:center;
+color:white;
+box-shadow:0 0 30px rgba(0,255,255,.2);
+}
+
+h1{
+margin-bottom:10px;
+color:#whitd;
+}
+
+p{
+opacity:.8;
+margin-bottom:20px;
+}
+
+button{
+width:100%;
+padding:15px;
+margin:8px 0;
+border:none;
+border-radius:12px;
+background:#00d4ff;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px cyan;
+}
+
+#hasil{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>aira</h1>
+<p>selamat datang airaaa</p>
+
+<button onclick="pesan('KEREN TEU')">INI SEMUWA BUWAT DEDE</button>
+<button onclick="pesan('haiii dedeee gemesss')">HAIII</button>
+<button onclick="pesan('bingunggg apaaa yaaa')">bingung ngisi nya</button>
+<button onclick="pesan('dedeee samangatt teruss yaa sayangkuu cintakuuu')">pesan buat aira tercayang</button>
+<button onclick="pink()">Ganti Background</button>
+
+<div id="hasil">coba pencet</div>
+</div>
+
+<script>
+function pesan(teks){
+document.getElementById("hasil").innerHTML = teks;
+}
+
+function pink(){
+const warna   = "#" + Math.floor(Math.random()*16777215).toString(16).padStart(6,"0");
+document.body.style.background = warna;
+document.getElementById("hasil").innerHTML = "Background berhasil diubah!";
+}
+</script>
+
+</body>
+</html>
